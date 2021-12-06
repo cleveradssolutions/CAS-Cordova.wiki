@@ -42,8 +42,9 @@ For example: `Banner` ad.
 
 The processes of ad types can be disabled/enabled at any time using following method:
 ```js
-CleverAdsSolutions.enable
+CleverAdsSolutions.enableAd(adType, isEnabled, successCallback, errorCallback)
 ```
+`AdType: 0 is Banner, 1 - Interstitial, 2 - Rewarded`
 
 # General Ads settings
 ## Banner Size
@@ -88,16 +89,17 @@ However, you can choose to disable auto-request when you set `Manual` loading mo
 <b id="manual-f-3">^3</b>: Manual control loading mediation ads requires manual preparation of advertising content for display. Use ad loading methods before trying to show: `CAS.MobileAds.manager.LoadAd()`. 
 
 Change the Waterfall loading mode using the following method:
-```c#
-CAS.MobileAds.settings.loadingMode = mode;
+```js
+CleverAdsSolutions.setLoadingMode(loadingMode, successCallback, errorCallback)
 ```
+`Loading mode: 0 is FastestRequests, 1 - FastRequests, 2 - Optimal (Default), 3 - HighPerformance, 4 - HighestPerformance, 5 - Manual (need to call loadAd before showing the ad)`
 
 ## Debug log mode
 The enabled Debug Mode will display a lot of useful information for debugging about the states of the sdk with tag `CAS`.   
 Disabling the Debug Mode may improve application performance.  
 Change the Debug Mode flag at any time using the following method:
-```c#
-CAS.MobileAds.settings.isDebugMode = enabled;
+```js
+CleverAdsSolutions.setDebugMode(isEnable, successCallback, errorCallback)
 ```
 
 ## Analytics collection
@@ -106,32 +108,22 @@ Disabling analytics collection may save internet traffic and improve application
 > The Analytics collection has no effect on ad revenue.  
 
 Change the analytics collection flag at any time using the following method:
-```c#
-CAS.MobileAds.settings.analyticsCollectionEnabled = enabled;
+```js
+CleverAdsSolutions.setAnalyticsCollectionEnabled(isEnable, successCallback, errorCallback)
 ```
 
 ## Audience Tagged
 Choose the audience your game is targeting.  
-The changing audience will change the availability of the mediation network dependency. Please follow the instructions provided in the settings window. 
-
-## Execute events on Unity Thread
-Callbacks from CleverAdsSolutions are not guaranteed to be called on Unity thread.
-You can use EventExecutor to schedule each calls on the next `Update()` loop:
-```c#
-CAS.EventExecutor.Initialize();
-CAS.EventExecutor.Add(callback);
+```js
+CleverAdsSolutions.setTaggedAudience(audience, successCallback, errorCallback)
 ```
-OR enable `isExecuteEventsOnUnityThread` property to automatically schedule all calls on the next `Update()` loop.
-```c#
-CAS.MobileAds.settings.isExecuteEventsOnUnityThread = enable;
-```
-Disabled by default.  
+`audience: 0 is Undefined, 1 - Children, 2 - Not children`
 
 ## Muted Ads Sounds
 Sounds in ads mute state.  
 Disabled by default.  
-```c#
-CAS.MobileAds.settings.isMutedAdSounds = mute;
+```js
+CleverAdsSolutions.setMutedAdSounds(isMute, successCallback, errorCallback)
 ```
 
 ***
@@ -139,6 +131,4 @@ CAS.MobileAds.settings.isMutedAdSounds = mute;
 > 
 > - Follow our integration guides:
 >   - [Include Android](Include-Android) and add [Android solutions](Android-solutions)
->   - [Include iOS](Include-iOS) and add [iOS solutions](iOS-solutions)
->   - [Advanced integration](Advanced-integration)
->   - Start your [Cross promotion](Cross-promotion) campaign with Clever Ads Solutions.
+>   - [Include iOS](Include-iOS) and add [iOS solutions](iOS-solutions).
