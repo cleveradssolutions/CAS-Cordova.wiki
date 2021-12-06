@@ -43,7 +43,7 @@ The processes of ad types can be disabled/enabled at any time using following me
 ```js
 CleverAdsSolutions.enableAd(adType, isEnabled, successCallback, errorCallback)
 ```
-`AdType: 0 is Banner, 1 - Interstitial, 2 - Rewarded`
+`adType: 0 is Banner, 1 - Interstitial, 2 - Rewarded`
 
 # General Ads settings
 ## Banner Size
@@ -91,7 +91,7 @@ Change the Waterfall loading mode using the following method:
 ```js
 CleverAdsSolutions.setLoadingMode(loadingMode, successCallback, errorCallback)
 ```
-`Loading mode: 0 is FastestRequests, 1 - FastRequests, 2 - Optimal (Default), 3 - HighPerformance, 4 - HighestPerformance, 5 - Manual (need to call loadAd before showing the ad)`
+`loadingMode: 0 is FastestRequests, 1 - FastRequests, 2 - Optimal (Default), 3 - HighPerformance, 4 - HighestPerformance, 5 - Manual (need to call loadAd before showing the ad)`
 
 ## Debug log mode
 The enabled Debug Mode will display a lot of useful information for debugging about the states of the sdk with tag `CAS`.   
