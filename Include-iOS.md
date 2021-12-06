@@ -81,7 +81,7 @@ Apple has introduced privacy settings to access WiFi details from iOS 12 onwards
 
 > ⚠️ `[own_id]` is not an identifier of the manager. You enter a manager ID to download settings file.
 
-2. Add your AdMob App ID to your app's **Info.plist** file by adding a `GADApplicationIdentifier` key:
+2. Add your AdMob App ID to your app's **Info.plist** file by editting a `GADApplicationIdentifier` key:
 ```xml
 <!-- Sample AdMob App ID: ca-app-pub-3940256099942544~1458002511 -->
 <key>GADApplicationIdentifier</key>
