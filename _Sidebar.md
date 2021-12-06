@@ -8,7 +8,6 @@
   - [Optimal Ads solution](iOS-Optimal-Ads-solution)
 
 ## Test Your Integration
-- [Enabling test ads](Enabling-test-ads)
 - [Verify Integration](Verify-Integration)
 
 ## Advanced Settings
