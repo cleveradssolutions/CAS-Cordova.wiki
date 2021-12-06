@@ -15,7 +15,6 @@
 - [Debug log mode](#debug-log-mode)
 - [Analytics collection](#analytics-collection)
 - [Audience Tagged](#audience-tagged)
-- [Execute events on Unity Thread](#execute-events-on-unity-thread)
 - [Muted Ad sounds](#muted-ads-sounds)
 ***
 
