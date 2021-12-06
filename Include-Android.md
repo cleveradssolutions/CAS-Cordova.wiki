@@ -95,11 +95,6 @@ To remove a specific embedded permission (for example, ACCESS_COARSE_LOCATION), 
 </manifest>
 ```
 
-## Network security configuration
-Android 9.0 (API 28) blocks cleartext (non-HTTPS) traffic by default, which can prevent ads from serving correctly.  
-Read more about [Network security configuration](https://developer.android.com/training/articles/security-config)  
-
-
 ***
 > **What’s Next?**  
 > 
