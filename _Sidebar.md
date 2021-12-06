@@ -6,8 +6,6 @@
   - [Families Ads solution](Android-Families-Ads-solution)
 - [Include iOS](Include-iOS)  
   - [Optimal Ads solution](iOS-Optimal-Ads-solution)
-- [Cross Promotion](Cross-promotion) 
-- [Advanced integration](Advanced-integration)
 
 ## Test Your Integration
 - [Enabling test ads](Enabling-test-ads)
