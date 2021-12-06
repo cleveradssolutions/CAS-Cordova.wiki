@@ -1,4 +1,4 @@
-After adding [Optimal Ads solution](Android-Optimal-Ads-solution) or [Families Ads solution](Android-Families-Ads-solution) you need to configure your project.
+⚠️ After adding [Optimal Ads solution](Android-Optimal-Ads-solution) or [Families Ads solution](Android-Families-Ads-solution) you need to configure your project.
 
 ## Configure platform 
 In your open command line, navigate to Your Project directory   
@@ -66,10 +66,3 @@ To remove a specific embedded permission (for example, ACCESS_COARSE_LOCATION), 
   <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" tools:node="remove"/>
 </manifest>
 ```
-
-***
-> **What’s Next?**  
-> 
-> Integrate mediation SDK to the dependencies section of your application:
-> - [Optimal Ads solution](Optimal-Ads-solution)
-> - [Families Ads solution](Families-Ads-solution)
