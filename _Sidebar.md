@@ -17,9 +17,7 @@
 - [Targeting Options](Targeting-Options)
 
 ## Implementation
-- Initialize Ad Manager  
-[UnityEditor](Manager-Ad-object) | [Script C#](Initialize-SDK)
-- Banner Ad unit  
+- [Initialize Ad Manager](Initialize-SDK)
 [UnityEditor](Banner-Ad-object) | [Script C#](Banner-Ads)
 - Interstitial Ad unit  
 [UnityEditor](Interstitial-Ad-object) | [Script C#](Interstitial-Ads)
