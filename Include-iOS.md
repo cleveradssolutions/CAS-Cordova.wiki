@@ -94,4 +94,4 @@ Apple has introduced privacy settings to access WiFi details from iOS 12 onwards
 > **What’s Next?**  
 > 
 > - Integrate mediation frameworks:
->   - [Optimal Ads solution](Optimal-Ads-solution)
+>   - [Optimal Ads solution](iOS-Optimal-Ads-solution)
