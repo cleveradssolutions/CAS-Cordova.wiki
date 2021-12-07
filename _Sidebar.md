@@ -17,11 +17,10 @@
 - [Targeting Options](Targeting-Options)
 
 ## Implementation
-- [Initialize Ad Manager](Initialize-SDK)
-- [Banner Ad unit  ](Banner-Ads)
-- Interstitial Ad unit  
-[UnityEditor](Interstitial-Ad-object) | [Script C#](Interstitial-Ads)
-- Rewarded Ad unit  
-[UnityEditor](Rewarded-Ad-object) | [Script C#](Rewarded-Ads)
-- App Return Ad  
-[UnityEditor](Return-To-Play-Ad-Object) | [Script C#](App-Return-Ad)
+- [Initialize Manager](Initialize-SDK)
+- [Ad Content Callback](Ad-Content-Callback)
+- Ad Units
+  - [Banner](Banner-Ads)
+  - [Interstitial](Interstitial-Ads)
+  - [Rewarded](Rewarded-Ads)
+  - [App Return](App-Return-Ads)
