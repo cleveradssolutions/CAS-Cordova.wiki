@@ -39,7 +39,7 @@ When building and testing your apps, make sure you use test ads rather than live
 
 ## Allowed ads types in app
 To improve the performance of your application, we recommend that you only allow ad types that will actually be used in the application.
-For example: `banner: true`
+For example: `banner: true`.
 
 ***
 > **What’s Next?**  
