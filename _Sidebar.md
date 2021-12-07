@@ -18,7 +18,7 @@
 
 ## Implementation
 - [Initialize Ad Manager](Initialize-SDK)
-[UnityEditor](Banner-Ad-object) | [Script C#](Banner-Ads)
+- [Banner Ad unit  ](Banner-Ads)
 - Interstitial Ad unit  
 [UnityEditor](Interstitial-Ad-object) | [Script C#](Interstitial-Ads)
 - Rewarded Ad unit  
