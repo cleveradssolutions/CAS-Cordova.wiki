@@ -3,6 +3,7 @@
 
 - [Initialize MediationManager](#initialize-mediationmanager)
 - [Always test with test ads](#always-test-with-test-ads)
+- [Allowed ads types in app](#allowed-ads-types-in-app)
 ***
 
 ## Initialize MediationManager
