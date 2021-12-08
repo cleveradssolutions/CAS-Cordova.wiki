@@ -108,4 +108,4 @@ CleverAdsSolution.hideBanner(successCallback, errorCallback)
 > - Try another ad format:
 >   - [Interstitial Ads](Interstitial-Ads)
 >   - [Rewarded Ads](Rewarded-Ads)
->   - [App Open Ads](App-Open-Ads)
+>   - [App Return Ads](App-Return-Ads)
