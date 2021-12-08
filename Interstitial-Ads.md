@@ -33,11 +33,8 @@ CleverAdsSolutions.isAdReady(1, isReady, errorCallback)
 ```
 
 ## Show the ad
-The `showInterstitial()` method requires `Activity` and [AdCallback](Ad-Content-Callback) instances as arguments. 
-- `activity` The Activity instance should be the activity from which the interstitial ad is presented.
-- `callback` The callback for Interstitial ad events.
 ```js
-CleverAdsSolutions.loadAd(1, successCallback, errorCallback)
+CleverAdsSolutions.showAd(1, successCallback, errorCallback)
 ```
 
 ## Minimum interval between Interstitial ads 
