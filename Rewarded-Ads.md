@@ -52,4 +52,4 @@ CleverAdsSolutions.setAllowInterstitialAdsWhenRewardedCostAreLower(isAllow, succ
 > - Try another ad format:
 >   - [Banner Ads](Banner-Ads)
 >   - [Interstitial Ads](Interstitial-Ads)
->   - [App Open Ads](App-Open-Ads)
+>   - [App Return Ads](App-Return-Ads)
