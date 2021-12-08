@@ -4,6 +4,7 @@
 - [Ad Size](#ad-size)
   - [Adaptive Banners](#adaptive-banners)
   - [Smart Banners](#smart-banners)
+- [Ad Position](#ad-position)
 - [Load Banner Ad](#load-banner-ad)
 - [Check Ad Availability](#check-ad-availability)
 - [Banner refresh rate](#banner-refresh-rate)
