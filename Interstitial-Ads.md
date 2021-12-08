@@ -61,7 +61,7 @@ Interstitial ads work best in apps with natural transition points. The conclusio
 - Remember to pause the action when displaying an interstitial ad.  
 There are a number of different types of interstitial ads: text, image, video, and more. It's important to make sure that when your app displays an interstitial ad, it also suspends its use of some resources to allow the ad to take advantage of them. For example, when you make the call to display an interstitial ad, be sure to pause any audio output being produced by your app.
 - Allow for adequate loading time.  
-Just as it's important to make sure you display interstitial ads at an appropriate time, it's also important to make sure the user doesn't have to wait for them to load. Loading the ad in advance by calling `loadInterstitial()` before you intend to call `showInterstitial()` can ensure that your app has a fully loaded interstitial ad at the ready when the time comes to display one.
+Just as it's important to make sure you display interstitial ads at an appropriate time, it's also important to make sure the user doesn't have to wait for them to load. Loading the ad in advance by calling `load interstitial` before you intend to call `show interstitial` can ensure that your app has a fully loaded interstitial ad at the ready when the time comes to display one.
 - Don't flood the user with ads.  
 While increasing the frequency of interstitial ads in your app might seem like a great way to increase revenue, it can also degrade the user experience and lower clickthrough rates. Make sure that users aren't so frequently interrupted that they're no longer able to enjoy the use of your app.
 
