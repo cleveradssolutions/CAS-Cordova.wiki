@@ -45,6 +45,21 @@ Use the static method getSmartBanner(context) in the AdSize class to get the sma
 CleverAdsSolutions.setBannerSizeId(3, successCallback, errorCallback)
 ```
 
+## Ad Position
+To set banner position, you need call:
+```js
+CleverAdsSolutions.setBannerPositionId(BannerPosition constant, successCallback, errorCallback)
+```
+
+|    Position    | BannerPosition constant |
+|:--------------:|:-----------------------:|
+|   Top Center   |            0            |
+|    Top Left    |            1            |
+|   Top Right    |            2            |
+|  Bottom Center |            3            |
+|   Bottom Left  |            4            |
+|  Bottom Right  |            5            |
+
 ## Load Banner Ad 
 By default, the auto-load ads mode is used and a load method does not need to be called.  
 If you use `LoadingManagerMode.Manual` then please call load after create `CASBannerView` and change banner size.  
