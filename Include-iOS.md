@@ -12,7 +12,7 @@ In your open command line, navigate to Your Project directory
 
 `cordova platform add iOS` 
 
-`After adding a platform, open `platform/ios/project.xcworkspace` in XCode for next steps.`
+After adding a platform, open `platform/ios/Project_Name.xcworkspace` in `XCode` for next steps.
 
 ## App Transport Security
 With the release of iOS 9 Apple introduced ATS, which requires apps to make secure network connections via SSL and enforces HTTPS connections through its requirements on the SSL version, encryption cipher, and key length. At this time, CAS highly recommends **disabling ATS** in your application. Please note that, while CAS fully supports HTTPS, some of our advertisers and 3rd party ad tracking providers do not. Therefore enabling ATS may result in a reduction in fill rate.  
