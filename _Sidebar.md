@@ -1,10 +1,9 @@
 ## Integration
 - [Project Setup](Project-Setup)  
-- [Include Android](Include-Android)  
   - [Optimal Ads solution](Android-Optimal-Ads-solution)
   - [Families Ads solution](Android-Families-Ads-solution)
+- [Include Android](Include-Android)
 - [Include iOS](Include-iOS)  
-  - [Optimal Ads solution](iOS-Optimal-Ads-solution)
 - [Verify Integration](Verify-Integration)
 
 ## Implementation
