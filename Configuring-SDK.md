@@ -20,45 +20,6 @@
 
 In your Cordova project you can modify default settings for each native platform at runtime.  
 
-# Settings to initialize mediation managers
-## Test Ad Mode
-The quickest way to testing is to enable Test Ad Mode. These ad are not associated with your account, so there's no risk of your account generating invalid traffic when using these ad units.  
-Read more about [Test ad mode](Initialize-SDK).
-
-## Manager Ids
-A `manager ID` is a unique ID number assigned to each of your ad placements when they're created in CAS.  
-The manager ID is added to your app's code and used to identify ad requests.  
-If you haven't created an CAS account and registered an app yet, now's a great time to do so at [cleveradssolutions.com](https://cleveradssolutions.com).  
-In a real app, it is important that you use your actual CAS manager ID.  
-
-⭐ To work properly, you must define all identifiers that will be used in the application for a specific platform.
-
-> If you're just looking to experiment with the SDK, though, you can use the **Test Ad Mode** above with any manager ID.  
-
-## Allowed ads types in app
-To improve the performance of your application, we recommend that you only allow ad types that will actually be used in the application.  
-For example: `Banner` ad.  
-
-The processes of ad types can be disabled/enabled at any time using following method:
-```js
-CleverAdsSolutions.enableAd(adType, isEnabled, successCallback, errorCallback)
-```
-`adType: 0 is Banner, 1 - Interstitial, 2 - Rewarded`
-
-# General Ads settings
-## Banner Size
-Select the [Banner Ad size](Banner-Ads#ad-size) to initialize.  
-
-## Banner Refresh rate
-An ad unit’s [automatic refresh rate](Banner-Ads##ad-refresh-rate) (in seconds) determines how often a new ad request is generated for that ad unit.  
-We recomended using refresh rate 30 seconds. However, you can choose any value you want longer than 10 seconds.  
-
-## Interstitial impression interval
-You can limit the posting of an interstitial ad to a period of time in seconds after the ad is closed, during which display attempts will fail. More about [Interstitial impression interval](Interstitial-Ads#interstitial-impression-interval).
-
-## Allow Interstitial Ad when the cost of the Rewarded Ad is lower
-The option will compare ad cost and serve regular interstitial ads when rewarded video ads are expected to generate less revenue or not ready. More about [Redirect to Interstitial Ad](Rewarded-Ads#allow-interstitial-ads).
-
 ## Loading mode
 Managing ad availability is not easy. Keeping a balance between maximum ad availability while minimizing waste (network calls - which may affect user experience and data usage - and calls to mediated networks APIs - which may negatively impact eCPM if their inventory never gets to be shown to a user) can turn out to be harder than expected. In fact, often, it is simply guess work as you cannot predict ahead of time when a user will reach a moment in your application or game where it makes sense to show an Interstitial or offer the possibility to watch a Rewarded ad.
 
