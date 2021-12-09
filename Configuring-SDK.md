@@ -35,14 +35,14 @@ This means two things:
 
 However, you can choose to disable auto-request when you set `Manual` loading mode.
 
-|        Mode        |  Load<sup>[*1](#load-f-1)</sup>  | Impact on App performance | Memory usage |        Actual ads<sup>[*2](#actual-f-2)</sup>       |
-|:------------------:|:------:|:-------------------------:|:------------:|:------------------------:|
-|   FastestRequests  |  Auto  |         Very high         |     High     |       Most relevant      |
-|    FastRequests    |  Auto  |            High           |    Balance   |      High relevance      |
-|  Optimal *(Default)*  |  Auto  |          Balance          |    Balance   |          Balance         |
-|   HighPerformance  |  Auto  |            Low            |      Low     |       Possible loss      |
-| HighestPerformance |  Auto  |          Very low         |      Low     |       Possible loss      |
-|       Manual      | Manual<sup>[*3](#manual-f-3)</sup> |          Very low         |      Low     | Depends on the frequency |
+|        Mode        |  Load<sup>[*1](#load-f-1)</sup>  | Impact on App performance | Memory usage |        Actual ads<sup>[*2](#actual-f-2)</sup>       | LoadingMode Constant |
+|:------------------:|:------:|:-------------------------:|:------------:|:------------------------:|:-----:|
+|   FastestRequests  |  Auto  |         Very high         |     High     |       Most relevant      |   0   |
+|    FastRequests    |  Auto  |            High           |    Balance   |      High relevance      |   1   |
+|  Optimal *(Default)*  |  Auto  |          Balance          |    Balance   |          Balance         |   2   |
+|   HighPerformance  |  Auto  |            Low            |      Low     |       Possible loss      |   3   |
+| HighestPerformance |  Auto  |          Very low         |      Low     |       Possible loss      |   4   |
+|       Manual      | Manual<sup>[*3](#manual-f-3)</sup> |          Very low         |      Low     | Depends on the frequency |   5   |
 
 <b id="load-f-1">^1</b>: Auto control load mediation ads starts immediately after initialization and will prepare displays automatically.  
 
