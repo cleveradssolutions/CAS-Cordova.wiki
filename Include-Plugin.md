@@ -7,8 +7,6 @@ In your open command line, navigate to Your Project directory
 
 `cordova plugin add @cleveradssolutions/cas.cordova.optimal`
 
-> ⭐ To receive release updates [![Subscribe](https://img.shields.io/github/watchers/cleveradssolutions/CAS-Cordova?label=Subscribe&style=social)](https://github.com/cleveradssolutions/CAS-Cordova/subscription)
-
 The solution of mediation networks that are always recommended to be used:  
 |      Network     |       Banner       |    Interstitial    |      Rewarded      | Privacy Policy |       Home       |
 |:----------------:|:------------------:|:------------------:|:------------------:|----------------|:----------------:|
