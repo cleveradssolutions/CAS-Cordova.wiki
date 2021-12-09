@@ -7,13 +7,6 @@
   - [Optimal Ads solution](iOS-Optimal-Ads-solution)
 - [Verify Integration](Verify-Integration)
 
-## Advanced Settings
-- [Runtime settings](Configuring-SDK)
-- [App-ads.txt](https://github.com/cleveradssolutions/App-ads.txt#cleveradssolutions-app-adstxt)
-- [Privacy Laws](Privacy-Laws)  
-  GDPR | CCPA | COPPA
-- [Targeting Options](Targeting-Options)
-
 ## Implementation
 - [Initialize Manager](Initialize-SDK)
 - [Ad Content Callback](Ad-Content-Callback)
@@ -22,3 +15,10 @@
   - [Interstitial](Interstitial-Ads)
   - [Rewarded](Rewarded-Ads)
   - [App Return](App-Return-Ads)
+
+## Advanced Settings
+- [Runtime settings](Configuring-SDK)
+- [App-ads.txt](https://github.com/cleveradssolutions/App-ads.txt#cleveradssolutions-app-adstxt)
+- [Privacy Laws](Privacy-Laws)  
+  GDPR | CCPA | COPPA
+- [Targeting Options](Targeting-Options)
