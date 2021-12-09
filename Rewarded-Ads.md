@@ -16,18 +16,20 @@ If you use `LoadingManagerMode.Manual` then please call load before each show ad
 ```js
 CleverAdsSolutions.loadAd(2, successCallback, errorCallback)
 ```
+`2 - is a rewarded Ad Type constant`
 
 ## Check the ad availability
 You can ask for the ad availability directly by calling the following function:
 ```js
-let isReady = false
+let isRewardedReady = false
 
-function isReady(data) {
-   isReady = data["isReady"];
+function isRewardedReadyCallback(data) {
+   isRewardedReady = data["isReady"];
 }
 
-CleverAdsSolutions.isAdReady(2, isReady, errorCallback) 
+CleverAdsSolutions.isAdReady(2, isRewardedReadyCallback, errorCallback) 
 ```
+`2 - is a rewarded Ad Type constant`
 
 ## Show the ad
 Before displaying a rewarded ad to users, you must present the user with an explicit choice to view rewarded ad content in exchange for a reward. Rewarded ads must always be an opt-in experience.  
@@ -35,6 +37,7 @@ Before displaying a rewarded ad to users, you must present the user with an expl
 ```js
 CleverAdsSolutions.showAd(2, successCallback, errorCallback) 
 ```
+`2 - is a rewarded Ad Type constant`
 
 ## Allow Interstitial ads
 Sometimes a situation occurs when filling Rewarded ads is not enough, in this case, you can allow the display of Interstitial ads to receiving a reward in any case.  
