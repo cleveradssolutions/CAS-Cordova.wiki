@@ -68,6 +68,7 @@ Also you can use the load for cancel current impression and load next ad.
 ```js
 CleverAdsSolutions.loadAd(0, successCallback, errorCallback)
 ```
+`0 - is a banner Ad Type constant`
 
 ## Check Ad Availability
 You can ask for the ad availability directly by calling the following function:
