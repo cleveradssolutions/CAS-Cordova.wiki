@@ -75,11 +75,11 @@ You can ask for the ad availability directly by calling the following function:
 ```js
 let isBannerReady = false
 
-function isReadyCallback(data) {
+function isBannerReadyCallback(data) {
    isBannerReady = data["isReady"];
 }
 
-CleverAdsSolutions.isAdReady(0, isReadyCallback, errorCallback) 
+CleverAdsSolutions.isAdReady(0, isBannerReadyCallback, errorCallback) 
 ```
 `0 - is a banner Ad Type constant`
 
