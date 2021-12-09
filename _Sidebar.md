@@ -5,8 +5,6 @@
   - [Families Ads solution](Android-Families-Ads-solution)
 - [Include iOS](Include-iOS)  
   - [Optimal Ads solution](iOS-Optimal-Ads-solution)
-
-## Test Your Integration
 - [Verify Integration](Verify-Integration)
 
 ## Advanced Settings
