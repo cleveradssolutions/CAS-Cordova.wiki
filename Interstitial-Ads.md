@@ -19,23 +19,26 @@ If you use `LoadingManagerMode.Manual` then please call load before each show ad
 ```js
 CleverAdsSolutions.loadAd(1, successCallback, errorCallback)
 ```
+`1 - is a interstitial Ad Type constant`
 
 ## Check the ad availability
 You can ask for the ad availability directly by calling the following function:
 ```js
-let isReady = false
+let isInterstitialReady = false
 
-function isReady(data) {
-   isReady = data["isReady"];
+function isInterstitialReadyCallback(data) {
+   isInterstitialReady = data["isReady"];
 }
 
-CleverAdsSolutions.isAdReady(1, isReady, errorCallback) 
+CleverAdsSolutions.isAdReady(1, isInterstitialReadyCallback, errorCallback) 
 ```
+`1 - is a interstitial Ad Type constant`
 
 ## Show the ad
 ```js
 CleverAdsSolutions.showAd(1, successCallback, errorCallback)
 ```
+`1 - is a interstitial Ad Type constant`
 
 ## Minimum interval between Interstitial ads 
 You can limit the posting of an interstitial ad to a period of time in seconds after the ad is closed, during which display attempts will fail.  
