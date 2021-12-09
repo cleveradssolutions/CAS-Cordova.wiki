@@ -1,4 +1,4 @@
-You need to choose one of the two solutions [Optimal Ads Solution](#optimal-ads-solution) or [Families Ads Solutions](#families-ads-solutions)
+You need to choose one of the two solutions: [Optimal Ads Solution](#optimal-ads-solution) or [Families Ads Solutions](#families-ads-solutions).
 
 ### Optimal Ads Solution 
 
