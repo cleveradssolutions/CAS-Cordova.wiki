@@ -1,10 +1,11 @@
-You need to choose one of the two solutions: [Optimal Ads](#optimal-ads-solution) or [Families Ads](#families-ads-solution).
+To use the plugin, you need to add it to the project by following the next steps:
+1. Open command line
+2. Navigate to Project directory with `package.json` file.  
+`cd path-to-project`
 
+CAS provide several solutions to choose from: [Optimal Ads](#optimal-ads-solution) or [Families Ads](#families-ads-solution).
 ### Optimal Ads Solution 
-
-In your open command line, navigate to Your Project directory
-`cd your_project_path` and type command:
-
+3. Add Optimal Ads solution plugin  
 `cordova plugin add @cleveradssolutions/cas.cordova.optimal`
 
 The solution of mediation networks that are always recommended to be used:  
@@ -23,12 +24,8 @@ The solution of mediation networks that are always recommended to be used:
 |    Mintegral    | :white_check_mark: | :white_check_mark: | :white_check_mark: | [Privacy Policy](https://www.mintegral.com/en/privacy/) |    [mintegral.com](https://www.mintegral.com/)    |
 
 ### Families Ads Solution
-In your open command line, navigate to Your Project directory
-`cd your_project_path` and type command:
-
+3. Add Families Ads solution plugin  
 `cordova plugin add @cleveradssolutions/cas.cordova.families`
-
-> ⭐ To receive release updates [![Subscribe](https://img.shields.io/github/watchers/cleveradssolutions/CAS-Cordova?label=Subscribe&style=social)](https://github.com/cleveradssolutions/CAS-Cordova/subscription)
 
 Google is focused on providing a great experience for families on Google Play and wants to help make sure that any ads served to children are appropriate and compliant with our policies. Review our ads and monetization policy in the Developer Policy Center.
 
