@@ -1,6 +1,5 @@
 ## Integration
 - [Project Setup](Project-Setup)  
-- [Configuring SDK](Configuring-SDK)
 - [Include Android](Include-Android)  
   - [Optimal Ads solution](Android-Optimal-Ads-solution)
   - [Families Ads solution](Android-Families-Ads-solution)
@@ -11,6 +10,7 @@
 - [Verify Integration](Verify-Integration)
 
 ## Advanced Settings
+- [Runtime settings](Configuring-SDK)
 - [App-ads.txt](https://github.com/cleveradssolutions/App-ads.txt#cleveradssolutions-app-adstxt)
 - [Privacy Laws](Privacy-Laws)  
   GDPR | CCPA | COPPA
