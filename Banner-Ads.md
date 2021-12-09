@@ -72,14 +72,15 @@ CleverAdsSolutions.loadAd(0, successCallback, errorCallback)
 ## Check Ad Availability
 You can ask for the ad availability directly by calling the following function:
 ```js
-let isReady = false
+let isBannerReady = false
 
-function isReady(data) {
-   isReady = data["isReady"];
+function isReadyCallback(data) {
+   isBannerReady = data["isReady"];
 }
 
-CleverAdsSolutions.isAdReady(0, isReady, errorCallback) 
+CleverAdsSolutions.isAdReady(0, isReadyCallback, errorCallback) 
 ```
+`0 - is a banner Ad Type constant`
 
 ## Banner refresh rate
 An ad unit’s automatic refresh rate determines how often a new ad request is generated for that ad unit.  
@@ -96,6 +97,7 @@ To show banner, you need call:
 ```js
 CleverAdsSolution.showAd(0, successCallback, errorCallback) 
 ```
+`0 - is a banner Ad Type constant`
 
 ## Hide Banner
 To hide banner, you need call:
