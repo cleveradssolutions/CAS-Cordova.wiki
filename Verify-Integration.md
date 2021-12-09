@@ -12,3 +12,11 @@ The Integration Helper tool reviews everything, including ad networks you may ha
 ## Don’t forget to implement app-ads.txt
 For both iOS and Android integrations, we encourage our partners to adopt this file and help us combat ad fraud.  
 Read detailed instructions on [how to create and upload your app-ads.txt file](https://github.com/cleveradssolutions/App-ads.txt#cleveradssolutions-app-adstxt).
+
+## Debug log mode
+The enabled Debug Mode will display a lot of useful information for debugging about the states of the sdk with tag `CAS`.   
+Disabling the Debug Mode may improve application performance.  
+Change the Debug Mode flag at any time using the following method:
+```js
+CleverAdsSolutions.setDebugMode(isEnable, successCallback, errorCallback)
+```
