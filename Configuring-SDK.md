@@ -93,14 +93,6 @@ CleverAdsSolutions.setLoadingMode(loadingMode, successCallback, errorCallback)
 ```
 `loadingMode: 0 is FastestRequests, 1 - FastRequests, 2 - Optimal (Default), 3 - HighPerformance, 4 - HighestPerformance, 5 - Manual (need to call loadAd before showing the ad)`
 
-## Debug log mode
-The enabled Debug Mode will display a lot of useful information for debugging about the states of the sdk with tag `CAS`.   
-Disabling the Debug Mode may improve application performance.  
-Change the Debug Mode flag at any time using the following method:
-```js
-CleverAdsSolutions.setDebugMode(isEnable, successCallback, errorCallback)
-```
-
 ## Analytics collection
 If your application uses [Google Analytics (Firebase)](https://firebase.google.com/docs/analytics) then Clever Ads Solutions collects ad impressions and states to analytic.  
 Disabling analytics collection may save internet traffic and improve application performance.   
