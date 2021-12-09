@@ -1,5 +1,9 @@
-⚠️ After adding [Optimal Ads solution](Android-Optimal-Ads-solution) or [Families Ads solution](Android-Families-Ads-solution) you need to configure your project.
-
+- [Configure platform](#configure-platform)
+- [Configure AdMod App Id and add own settings file](#configure-admob-app-id-and-add-own-settings-file)
+- [Update AndroidManifest permissions](update-androidmanifest-permissions)
+- [Optional permissions](optional-permissions)
+- [Included permissions in SDK](included-permissions-in-sdk)
+***
 ## Configure platform 
 In your open command line, navigate to Your Project directory   
 `cd your_project_path` and type command:   
