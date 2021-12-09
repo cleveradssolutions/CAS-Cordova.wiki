@@ -1,5 +1,5 @@
 ## Integration
-- [Project Setup](Project-Setup)  
+- [Include Plugin](Project-Setup)  
   - [Optimal Ads solution](Optimal-Ads-solution)
   - [Families Ads solution](Families-Ads-solution)
 - [Include Android](Include-Android)
