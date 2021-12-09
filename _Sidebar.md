@@ -1,7 +1,5 @@
 ## Integration
 - [Include Plugin](Include-Plugin)  
-  - [Optimal Ads solution](Optimal-Ads-solution)
-  - [Families Ads solution](Families-Ads-solution)
 - [Include Android](Include-Android)
 - [Include iOS](Include-iOS)  
 - [Verify Integration](Verify-Integration)
