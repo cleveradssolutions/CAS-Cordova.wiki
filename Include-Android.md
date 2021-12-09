@@ -1,8 +1,8 @@
 - [Configure platform](#configure-platform)
-- [Configure AdMod App Id and add own settings file](#configure-admob-app-id-and-add-own-settings-file)
-- [Update AndroidManifest permissions](update-androidmanifest-permissions)
-- [Optional permissions](optional-permissions)
-- [Included permissions in SDK](included-permissions-in-sdk)
+- [Configure AdMod App Id and add own settings file](#configure-admob-appid-and-add-own-settings-file)
+- [Update AndroidManifest permissions](#update-androidmanifest-permissions)
+- [Optional permissions](#optional-permissions)
+- [Included permissions in SDK](#included-permissions-in-sdk)
 ***
 ## Configure platform 
 In your open command line, navigate to Your Project directory   
