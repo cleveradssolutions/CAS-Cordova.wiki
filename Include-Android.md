@@ -59,8 +59,6 @@ You can find your Admob App ID in the CAS UI:
 ```
 The Google Mobile Ads SDK was initialized incorrectly.
 ```
-
-**Note:** If you haven't created an CAS account and registered an app yet, now's a great time to do so. In a real app, it is important that you use your actual AdMob app ID, not the one listed above. If you're just looking to experiment with the SDK in a Hello World app, though, you can use the sample App ID shown above.   
    
 ## Update AndroidManifest permissions
 Add the following permissions to your `platforms/android/app/src/main/AndroidManifest.xml` file inside the `<manifest>` tag but outside the `<application>` tag:
