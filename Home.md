@@ -5,7 +5,7 @@ Prerequisites:
   - 10 or higher
 - Android
   - Minimum API Level: 4.4 (API level 19)
-  - Target API Level: 10.0 (API level 29) or higher
+  - Target API Level: 12.0 (API level 31) or higher
   - Gradle 3.4.3 or higher
 - iOS
   - XCode version 12.5 or higher
