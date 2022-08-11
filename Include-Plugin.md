@@ -57,6 +57,42 @@ To do this, just add the following line to your app `AndroidManifest.xml` file i
 </manifest>
 ```
 
+## Advanced Integration 
+Advanced Integration  makes it possible to choose any variations of mediation networks.  
+Feel free not to use ready-made (`optimal` or `families`) solutions, and choose which mediated ad networks you want to integrate by adding following `plugins` to your project.  
+
+### Base sdk
+:zap: Note: When you are not using a ready-made solution, you must add a CAS Base (`cas-base`) plugin.
+```
+cordova plugin add @cleveradssolutions/cas.cordova.base`
+```
+
+#### Certified ad SDKs of Google Designed for Families
+```
+  cordova plugin add @cleveradssolutions/cas.cordova.admob        // Google Ads | Admob
+  cordova plugin add @cleveradssolutions/cas.cordova.unity        // Unity Ads
+  cordova plugin add @cleveradssolutions/cas.cordova.ironsource   // IronSource
+  cordova plugin add @cleveradssolutions/cas.cordova.adcolony     // AdColony
+  cordova plugin add @cleveradssolutions/cas.cordova.kidoz        // Kidoz
+  cordova plugin add @cleveradssolutions/cas.cordova.vungle       // Vungle
+  cordova plugin add @cleveradssolutions/cas.cordova.applovin     // AppLovin
+  cordova plugin add @cleveradssolutions/cas.cordova.inmobi       // InMobi
+```
+#### Ad networks available only for children's audience.
+The following networks are also certified Google Designed for Families, and cannot monetize applications that are not included children audience.
+```
+  cordova plugin add @cleveradssolutions/cas.cordova.superawesome // SuperAwesome
+```
+#### Not certified ad SDKs of Google Designed for Families
+```
+  cordova plugin add @cleveradssolutions/cas.cordova.facebook     // Meta Audience Network
+  cordova plugin add @cleveradssolutions/cas.cordova.mytarget     // MyTarget
+  cordova plugin add @cleveradssolutions/cas.cordova.mintegral    // Mintegral
+  cordova plugin add @cleveradssolutions/cas.cordova.pangle       // Pangle
+  cordova plugin add @cleveradssolutions/cas.cordova.tapjoy       // Tapjoy
+  cordova plugin add @cleveradssolutions/cas.cordova.yandex       // Yandex Ads
+```
+
 ***
 > **What’s Next?**  
 > 
