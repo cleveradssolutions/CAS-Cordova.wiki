@@ -91,6 +91,8 @@ The following networks are also certified Google Designed for Families, and cann
   cordova plugin add @cleveradssolutions/cas.cordova.pangle       // Pangle
   cordova plugin add @cleveradssolutions/cas.cordova.tapjoy       // Tapjoy
   cordova plugin add @cleveradssolutions/cas.cordova.yandex       // Yandex Ads
+  cordova plugin add @cleveradssolutions/cas.cordova.fyber        // Fyber Ads (in closed beta)
+
 ```
 
 ***
