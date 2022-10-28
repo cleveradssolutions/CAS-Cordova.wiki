@@ -18,11 +18,11 @@ This documentation is provided for compliance with the European Union's [General
 **Passing Consent** to CAS API, use this functions:  
 When the user **provide consent** use:
 ```js
-CleverAdsSolutions.setUserConsentStatus(2, successCallback, errorCallback) 
+CleverAdsSolutions.setUserConsentStatus(1, successCallback, errorCallback) 
 ```
 When the user **did not consent** use:
 ```js
-CleverAdsSolutions.setUserConsentStatus(1, successCallback, errorCallback) 
+CleverAdsSolutions.setUserConsentStatus(2, successCallback, errorCallback) 
 ```
 By default, user consent management is passed on to media networks:
 ```js
