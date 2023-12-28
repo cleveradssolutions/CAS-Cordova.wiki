@@ -6,7 +6,6 @@
 [unNotes]: https://github.com/Unity-Technologies/unity-ads-android/releases
 [IronSource]: https://www.ironsrc.com
 [isNotes]: https://developers.ironsrc.com/ironsource-mobile/android/sdk-change-log
-[AdColony]: https://www.adcolony.com
 [acNotes]: https://github.com/AdColony/AdColony-Android-SDK/blob/master/CHANGELOG.md
 [Kidoz]: https://kidoz.net
 [kzNotes]: https://github.com/Kidoz-SDK/KIDOZ_Android_SDK_Example-Android-Studio/blob/master/CHANGELOG.md
@@ -132,7 +131,7 @@ The following networks are also certified Google Designed for Families, and cann
   cordova plugin add @cleveradssolutions/cas.cordova.pangle       // Pangle
   cordova plugin add @cleveradssolutions/cas.cordova.tapjoy       // Tapjoy
   cordova plugin add @cleveradssolutions/cas.cordova.yandex       // Yandex Ads
-
+  cordova plugin add @cleveradssolutions/cas.cordova.bigo       // Bigo
 ```
 
 ***
